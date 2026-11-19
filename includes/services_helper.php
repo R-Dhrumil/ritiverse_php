@@ -44,7 +44,9 @@ function get_default_services_data() {
                 ['q' => 'Do we get 100% full source code ownership?', 'a' => 'Yes, unconditionally. All source code, design assets, and database schemas are transferred to your GitHub account upon milestone completion. You are never locked into our agency.'],
                 ['q' => 'Will our website be mobile-friendly and fast on 4G/5G?', 'a' => 'Absolutely. We test across actual iPhone and Android devices to guarantee responsive rendering and sub-2-second loading, ensuring maximum lead conversion.'],
                 ['q' => 'Do you work with international clients across US, UK, and Europe?', 'a' => 'Yes. Over 50% of our software and website development projects are for international clients across the US, UK, UAE, Europe, and Australia. We provide overlapping work hours (EST, PST, GMT, GST), weekly video sprint reviews, direct Slack/WhatsApp communication, and transparent milestone invoicing.'],
-                ['q' => 'How do you ensure search engines rank our new website?', 'a' => 'We build every site with clean semantic HTML5 architecture, sub-2-second Core Web Vitals speed, automated XML sitemaps, OpenGraph metadata, and Google JSON-LD Schema.org rich snippets out of the box.']
+                ['q' => 'How do you ensure search engines rank our new website?', 'a' => 'We build every site with clean semantic HTML5 architecture, sub-2-second Core Web Vitals speed, automated XML sitemaps, OpenGraph metadata, and Google JSON-LD Schema.org rich snippets out of the box.'],
+                ['q' => 'How does a custom business website with an editable menu or CMS admin panel work?', 'a' => 'We engineer a custom, lightweight admin panel where cafe, restaurant, or business owners can update daily specials, services, photo galleries, and prices in seconds without touching code or paying recurring developer maintenance retainers.'],
+                ['q' => 'How much does a custom cafe, restaurant, or business website cost?', 'a' => 'A custom business website with an admin panel is a fixed milestone investment ranging between ₹25,000 to ₹60,000 ($300 to $900 USD) with 100% source code ownership, zero monthly agency retainers, and sub-2-second Core Web Vitals speeds.']
             ]
         ],
 
@@ -78,7 +80,8 @@ function get_default_services_data() {
             'faqs' => [
                 ['q' => 'Can one app run on both Android and iOS devices?', 'a' => 'Yes. We utilize cross-platform architectures like React Native and Flutter which deliver native 60fps performance on both iOS and Android from a single unified codebase, cutting your development budget by nearly 40%.'],
                 ['q' => 'Do you handle the App Store and Google Play publishing process?', 'a' => 'Yes. We prepare all app screenshots, privacy policy manifests, store listings, and handle the entire review submission until your app is live and downloadable.'],
-                ['q' => 'Can the app work when the user has no internet connection?', 'a' => 'Yes. We implement offline-first database synchronization so users can browse products, take notes, or review records offline, automatically syncing when connection resumes.']
+                ['q' => 'Can the app work when the user has no internet connection?', 'a' => 'Yes. We implement offline-first database synchronization so users can browse products, take notes, or review records offline, automatically syncing when connection resumes.'],
+                ['q' => 'React Native vs Flutter for startup apps in 2026: Which framework should I choose?', 'a' => 'Both frameworks deliver fluid 60fps native performance. Choose React Native if you have an existing React web codebase or want to share UI components between web portals and mobile. Choose Flutter if you require custom, pixel-identical brand styling rendered uniformly across iOS and Android. RiTiVerse helps startups choose the right architecture to cut mobile engineering costs by up to 40%.']
             ]
         ],
 
@@ -112,7 +115,9 @@ function get_default_services_data() {
             'faqs' => [
                 ['q' => 'Why invest in custom software instead of buying an existing tool?', 'a' => 'Existing tools charge per-user monthly subscriptions and force your team into rigid workflows. Custom software is built exactly for your business logic, gives you 100% intellectual property ownership, and scales forever with zero extra license costs.'],
                 ['q' => 'Can this software integrate with our existing accounting or logistics systems?', 'a' => 'Yes. We specialize in building secure API bridges that sync bidirectional data with Tally, QuickBooks, WhatsApp Business, payment processors, GPS trackers, and shipping partners.'],
-                ['q' => 'Do you provide full API documentation and post-deployment support?', 'a' => 'Yes. Every backend engine and API microservice comes with comprehensive Postman / Swagger documentation, automated database seeders, Docker container manifests, and a 30-day post-launch warranty with team training.']
+                ['q' => 'Do you provide full API documentation and post-deployment support?', 'a' => 'Yes. Every backend engine and API microservice comes with comprehensive Postman / Swagger documentation, automated database seeders, Docker container manifests, and a 30-day post-launch warranty with team training.'],
+                ['q' => 'Can you build a secure custom client portal for an accounting, legal, or healthcare firm?', 'a' => 'Yes. We engineer private, end-to-end encrypted client portals with document vaults, automated tax and deadline reminders, and role-based access control (RBAC) compliant with the DPDP Act 2023 and HIPAA security requirements.'],
+                ['q' => 'How do you automate inventory synchronization between Shopify and a custom CRM or ERP?', 'a' => 'We engineer real-time webhook microservices that sync stock balances in sub-second time (<800ms) across central warehouses whenever an online order occurs, automatically generating GST packaging slips and courier tracking numbers.']
             ]
         ],
 
@@ -216,7 +221,9 @@ function get_default_services_data() {
             'faqs' => [
                 ['q' => 'Which payment gateways can we connect to our store?', 'a' => 'We integrate all major payment gateways including Razorpay, Stripe, PhonePe, Cashfree, PayU, and Cash on Delivery (COD) with automated OTP verification.'],
                 ['q' => 'Can orders be automatically sent to shipping couriers?', 'a' => 'Yes. We integrate courier APIs like Shiprocket and Delhivery so tracking numbers and shipping labels generate automatically when an order is packed.'],
-                ['q' => 'Do you take any percentage of our sales?', 'a' => 'Never. Unlike Shopify, RiTiVerse takes 0% commission on your sales. 100% of your earnings go straight to your bank account.']
+                ['q' => 'Do you take any percentage of our sales?', 'a' => 'Never. Unlike Shopify, RiTiVerse takes 0% commission on your sales. 100% of your earnings go straight to your bank account.'],
+                ['q' => 'How does a commission-free food ordering system with instant QR code menus work?', 'a' => 'We build instant, zero-commission ordering portals where guests scan a table or counter QR code that opens an interactive digital menu directly in their mobile browser without downloading heavy 10MB PDF files. Guests order and pay directly via PhonePe, UPI, or cards, saving restaurant owners the 25% to 30% cut taken by third-party delivery apps.'],
+                ['q' => 'Can customers place direct food orders on WhatsApp?', 'a' => 'Yes! The ordering system compiles the customer\'s selected items, delivery address or table number, and total price into a pre-formatted WhatsApp message sent directly to your kitchen or billing counter for low-friction ordering.']
             ]
         ]
     ];

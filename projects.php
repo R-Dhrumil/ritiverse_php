@@ -417,6 +417,22 @@ $projects_faq_schema = [
                 '@type' => 'Answer',
                 'text' => 'Yes. Every project includes a 30-day post-launch warranty covering technical support, speed verification, bug fixes, and hands-on team onboarding with zero mandatory recurring retainers.'
             ]
+        ],
+        [
+            '@type' => 'Question',
+            'name' => 'Can RiTiVerse build custom client portals or automate inventory between Shopify and custom CRM?',
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => 'Yes. We build bespoke client portals with role-based access for accounting and legal firms, and engineer webhook microservices that sync inventory and orders between Shopify/WooCommerce and custom CRM/ERP systems in sub-800ms with automated GST invoice generation.'
+            ]
+        ],
+        [
+            '@type' => 'Question',
+            'name' => 'Do you build commission-free ordering systems with WhatsApp and PhonePe integrations?',
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => 'Yes. We engineer zero-commission web ordering systems and instant QR code menus (no heavy PDF downloads) integrated with PhonePe, UPI, and WhatsApp direct checkout, allowing businesses to retain 100% of their revenue without paying 25% to 30% aggregator platform fees.'
+            ]
         ]
     ]
 ];
@@ -458,9 +474,19 @@ $projects_faq_schema = [
           <p style="color: var(--color-text-secondary, #5a5347); line-height: 1.7; margin: 0;">Every platform is engineered for <strong>Core Web Vitals</strong> optimization: next-generation WebP media, Brotli server compression, semantic HTML5, zero unnecessary JS libraries, and clean database indexes ensuring sub-2-second page loads.</p>
         </div>
 
-        <div class="faq-item" style="padding: 1.5rem 0;">
+        <div class="faq-item" style="border-bottom: 1px solid rgba(226,218,204,0.85); padding: 1.5rem 0;">
           <h3 style="font-size: 1.05rem; font-weight: 600; margin-bottom: 0.5rem;">Does RiTiVerse provide post-launch support and warranty?</h3>
           <p style="color: var(--color-text-secondary, #5a5347); line-height: 1.7; margin: 0;">Yes. Every completed project includes a <strong>30-day post-launch warranty</strong> covering bug fixes, speed checks, and technical onboarding for your internal team with zero forced monthly retainers.</p>
+        </div>
+
+        <div class="faq-item" style="border-bottom: 1px solid rgba(226,218,204,0.85); padding: 1.5rem 0;">
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin-bottom: 0.5rem;">Can RiTiVerse build custom client portals or automate inventory between Shopify and custom CRM?</h3>
+          <p style="color: var(--color-text-secondary, #5a5347); line-height: 1.7; margin: 0;">Yes. We engineer bespoke client portals with role-based access for accounting and professional firms, and build webhook microservices that sync inventory and orders between Shopify/WooCommerce and custom CRM/ERP platforms in <strong>sub-800ms</strong> with automated packaging slips and GST invoicing.</p>
+        </div>
+
+        <div class="faq-item" style="padding: 1.5rem 0;">
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin-bottom: 0.5rem;">Do you build commission-free ordering systems with WhatsApp and PhonePe integrations?</h3>
+          <p style="color: var(--color-text-secondary, #5a5347); line-height: 1.7; margin: 0;">Yes. We engineer zero-commission web ordering systems and instant QR code menus (no heavy PDF downloads) integrated with PhonePe, UPI, and WhatsApp direct checkout, allowing businesses to retain <strong>100% of their revenue</strong> without paying 25% to 30% delivery aggregator fees.</p>
         </div>
 
       </div>

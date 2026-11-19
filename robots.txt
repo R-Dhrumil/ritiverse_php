@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
 Disallow: /api/
 Disallow: /includes/
@@ -44,6 +45,7 @@ Disallow: /logs/
 User-agent: GPTBot
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
 Disallow: /api/
 Disallow: /includes/
@@ -53,12 +55,14 @@ Disallow: /logs/
 User-agent: ChatGPT-User
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
 
 # Google Gemini / Bard AI
 User-agent: Google-Extended
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
 Disallow: /api/
 Disallow: /includes/
@@ -67,6 +71,7 @@ Disallow: /includes/
 User-agent: PerplexityBot
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
 Disallow: /api/
 Disallow: /includes/
@@ -75,11 +80,13 @@ Disallow: /includes/
 User-agent: anthropic-ai
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
 
 User-agent: ClaudeBot
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
 
 # Meta AI
@@ -101,5 +108,6 @@ Disallow: /admin/
 User-agent: CCBot
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 
 Sitemap: https://ritiverse.in/sitemap.xml

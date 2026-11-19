@@ -211,8 +211,17 @@ $social_facebook = get_setting('social_facebook', defined('SOCIAL_FACEBOOK') ? S
           "CRM Software Development",
           "ERP Software Development",
           "Mobile Application Development",
-          "E-Commerce Development"
+          "E-Commerce Development",
+          "React Native and Flutter Architecture",
+          "Shopify to Custom CRM Inventory Automation",
+          "Commission-Free Online Ordering Systems",
+          "WhatsApp Business API Integrations",
+          "PhonePe and UPI Payment Integrations",
+          "Custom Client Portals for Accounting and Legal",
+          "Generative Engine Optimization and Answer Engines"
         ],
+        "paymentAccepted": ["UPI", "Credit Card", "Net Banking", "Wire Transfer"],
+        "currenciesAccepted": "INR, USD, GBP, EUR, AED",
         "sameAs": [
           "<?= e($social_linkedin) ?>",
           "<?= e($social_instagram) ?>",
