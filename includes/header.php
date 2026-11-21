@@ -503,8 +503,17 @@ $social_facebook = get_setting('social_facebook', defined('SOCIAL_FACEBOOK') ? S
       </a>
     </div>
 
-    <!-- Navigation Right Controls: 3-Line Animated Hamburger Trigger -->
-    <div class="synex-nav-right">
+    <!-- Navigation Right Controls: Share Button + 3-Line Animated Hamburger Trigger -->
+    <div class="synex-nav-right" style="display:flex; align-items:center; gap:10px;">
+      <a href="share.php" class="synex-share-btn" aria-label="RiTiVerse Digital Profile &amp; QR Code" title="Share &amp; QR Card" style="display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; border-radius:8px; border:1px solid rgba(26,18,9,0.15); background:#FFFFFF; color:var(--color-text-primary, #1a1209); text-decoration:none; transition:all 0.2s cubic-bezier(0.16,1,0.3,1);">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3"></circle>
+          <circle cx="6" cy="12" r="3"></circle>
+          <circle cx="18" cy="19" r="3"></circle>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+        </svg>
+      </a>
       <button class="synex-menu-trigger" id="synex-menu-trigger" aria-label="Open Fullscreen Navigation"
         aria-expanded="false" aria-controls="synex-fs-menu">
         <div class="hamburger-box">
@@ -591,6 +600,12 @@ $social_facebook = get_setting('social_facebook', defined('SOCIAL_FACEBOOK') ? S
               <li class="fs-nav-item">
                 <a href="contact.php" class="fs-nav-link <?= is_active('contact', $current_page) ?>">
                   <span class="nav-text">Contact</span>
+                  <span class="nav-arrow">↗</span>
+                </a>
+              </li>
+              <li class="fs-nav-item">
+                <a href="share.php" class="fs-nav-link <?= is_active('share', $current_page) ?>">
+                  <span class="nav-text">Digital Card (QR)</span>
                   <span class="nav-arrow">↗</span>
                 </a>
               </li>

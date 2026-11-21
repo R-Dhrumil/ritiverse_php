@@ -28,6 +28,7 @@ RiTiVerse provides modern software engineering without recurring agency hostage 
 - [Projects & Case Studies](https://ritiverse.in/projects.php): Production software engines, live client architectures, and technology portfolio.
 - [About Us & Standards](https://ritiverse.in/about.php): Core principles, development standards, 100% code ownership guarantee, and company background in Vadodara.
 - [Contact Development Team](https://ritiverse.in/contact.php): Schedule a free architectural consultation, direct engineer access, and project estimation.
+- [Digital Business Card & QR Share](https://ritiverse.in/share.php): Interactive company digital profile, downloadable QR code, direct developer contacts, vCard, and PDF profile export.
 
 ## Company Details
 

@@ -159,6 +159,7 @@ $extra_js = isset($extra_js) && is_array($extra_js) ? $extra_js : [];
             <li><a href="projects.php">Featured Projects</a></li>
             <li><a href="about.php">Philosophy &amp; Standards</a></li>
             <li><a href="contact.php">Start a Consultation</a></li>
+            <li><a href="share.php" style="color: var(--brand-orange, #f86800); font-weight: 600;">Digital Card &amp; QR (Share)</a></li>
             <li><a href="privacy-policy.php" style="color: var(--brand-orange, #f86800); font-weight: 600;">Privacy Notice (DPDP 2023)</a></li>
             <li><a href="terms.php">Terms of Service</a></li>
             <li><a href="privacy-request.php">Exercise Data Rights</a></li>
