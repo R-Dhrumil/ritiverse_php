@@ -1,0 +1,24 @@
+# RiTiVerse Production Asset Protection
+# Prevents any rewrite engine or directory index from intercepting image requests
+<IfModule mod_rewrite.c>
+  RewriteEngine Off
+</IfModule>
+
+Options -Indexes
+DirectoryIndex disabled
+
+# Force standard image MIME types
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType image/png .png
+  AddType image/jpeg .jpg .jpeg
+  AddType image/svg+xml .svg
+  AddType image/x-icon .ico
+  AddType video/mp4 .mp4
+  AddType video/quicktime .mov
+</IfModule>
+
+# Long-term browser caching for static assets
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

@@ -19,6 +19,9 @@ DirectoryIndex index.php index.html index.htm default.html default.htm
   # 2. Block direct access to internal / backend directories
   RewriteRule ^(includes|logs|\.agents|\.claude)/ - [F,L]
 
+  # 2b. Pass static asset directories directly without rewrite
+  RewriteRule ^(assets|css|js|uploads)/ - [L]
+
   # 3. Canonical HTTPS & www Redirect (Consolidates 100% domain authority to https://ritiverse.in)
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\.ritiverse\.in$ [NC]

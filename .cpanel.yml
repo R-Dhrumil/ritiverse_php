@@ -2,5 +2,7 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/ritivers/public_html/
+    - rm -f $DEPLOYPATH/index.html $DEPLOYPATH/assets/index.html $DEPLOYPATH/assets/.htaccess 2>/dev/null || true
     - /bin/cp -R * $DEPLOYPATH
     - /bin/cp -a .htaccess $DEPLOYPATH 2>/dev/null || true
+    - /bin/cp -a assets/.htaccess $DEPLOYPATH/assets/.htaccess 2>/dev/null || true
